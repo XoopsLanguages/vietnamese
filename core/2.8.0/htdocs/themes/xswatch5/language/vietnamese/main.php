@@ -116,3 +116,7 @@ define('THEME_OL_MEMBERS', 'Thành viên');
 define('THEME_OL_MEMBER', 'Thành viên');
 define('THEME_OL_GUESTS', 'Khách');
 define('THEME_OL_GUEST', 'Khách');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_MENUS', 'Trình đơn');
+define('THEME_TOOLBAR_LANGUAGES', 'Ngôn ngữ');

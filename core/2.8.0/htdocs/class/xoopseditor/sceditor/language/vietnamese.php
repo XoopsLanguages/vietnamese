@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Chiều rộng:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Chiều cao:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Liên kết wiki');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Trang wiki:');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'Âm thanh MP3');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'URL MP3 (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Không thể tải hình ảnh lên:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Hình ảnh lớn hơn mức mà danh mục hình ảnh này cho phép.');

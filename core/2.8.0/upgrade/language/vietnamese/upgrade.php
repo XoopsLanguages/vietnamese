@@ -37,3 +37,6 @@ define('_CONTINUE', 'Tiếp tục');
 define('XOOPS_ERROR_ENCOUNTERED', 'Lỗi');
 define('XOOPS_ERROR_SEE_BELOW', 'Xem bên dưới để biết thông báo.');
 define('_FILE_ACCESS_ERROR', 'Không thể truy cập tệp %s');
+
+// ---- scaffolded for [vietnamese] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Bật/tắt điều hướng');

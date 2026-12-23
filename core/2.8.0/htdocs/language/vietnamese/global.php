@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [vietnamese] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Hiện mật khẩu');
+define('_HIDE_PASSWORD', 'Ẩn mật khẩu');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Tài khoản chưa được lưu: không thể đọc cấp hiện tại của tài khoản. Vui lòng thử lại.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Tài khoản chưa được kích hoạt: không thể xóa các thiết bị đã ghi nhớ. Vui lòng thử lại.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Tài khoản chưa được lưu: cấp của tài khoản đã bị người khác thay đổi trong lúc đó. Hãy tải lại tài khoản và thử lại.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Không thể lưu tài khoản.');

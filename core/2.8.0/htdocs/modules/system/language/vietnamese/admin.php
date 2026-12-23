@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Sử dụng');
 define('_AM_SYSTEM_ACTIVE', 'Hoạt động');
 define('_AM_SYSTEM_MENUS', 'Thực đơn');
 define('_AM_SYSTEM_MENUS_DESC', 'Quản lý menu điều hướng trang web');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Ngôn ngữ');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Quản lý các ngôn ngữ giao diện đã cài đặt, trạng thái gói ngôn ngữ và các bản dịch ghi đè của trang.');

@@ -11,7 +11,7 @@ define('_AM_TH_ĐẠI LÝ', 'AGENT');
 define('_AM_TH_TYPE', 'Loại');
 define('_AM_TH_DESCRIPTION', 'Mô tả');
 define('_AM_TH_BADIPS','IP xấu<br><br><span style="font-weight:normal;">Viết mỗi IP một dòng<br>để trống nghĩa là tất cả IP đều được phép</span>');
-define('_AM_TH_GROUP1IPS','Các IP được phép cho Nhóm=1<br><br><span style="font-weight:normal;">Viết mỗi IP một dòng.<br>192.168. nghĩa là 192.168.*<br>blank nghĩa là tất cả IP đều được phép</span>');
+define('_AM_TH_GROUP1IPS','IP được phép cho Group=1<br><br><span style="font-weight:normal;">Nhập mỗi dòng một địa chỉ hoặc một tiền tố. Tiền tố kết thúc bằng dấu chấm hoặc dấu hai chấm (192.168. hoặc 2001:db8:).<br>Hãy bao gồm IP hiện tại của bạn hoặc để trống để cho phép mọi IP.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Nhật ký gọn');
 define('_AM_BUTTON_COMPACTLOG', 'Nén lại!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Các bản ghi trùng lặp (IP,Type) sẽ bị xóa');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Giờ qua');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Chưa lưu danh sách nào. Hãy nhập các địa chỉ hoặc tiền tố Nhóm 1 hợp lệ có bao gồm IP hiện tại của bạn, hoặc để trống trường này để cho phép mọi IP.');

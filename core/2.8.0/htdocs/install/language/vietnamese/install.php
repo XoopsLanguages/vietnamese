@@ -208,3 +208,12 @@ define('_WEBSITE_CENSOR_REPLACE', 'Rất tiếc');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'Hiện mật khẩu');
+define('ADMIN_HIDE_PASSWORDS', 'Ẩn mật khẩu');
+define('ERR_PASSWORD_CHARACTER', 'Mật khẩu chứa một ký tự không được phép sử dụng.');
+define('TOGGLE_NAVIGATION', 'Bật/tắt điều hướng');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'Các thư viện XOOPS chưa được cài đặt trong thư mục này: thiếu vendor/autoload.php hoặc thư viện XMF. Hãy dùng gói phát hành đã bao gồm chúng, hoặc chạy "composer install" trong thư mục gốc của mã nguồn.');

@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Kiểm tra bảng');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Phân tích bảng');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'bản ghi');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Tối ưu hóa bảng');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Không thể tạo hoặc bảo vệ thư mục dump, vì vậy chưa có bản dump nào được ghi.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Bản dump đã được ghi, nhưng không thể giới hạn quyền của nó chỉ cho chủ sở hữu (0600). Hãy kiểm tra tệp trước khi để nó trên máy chủ.');

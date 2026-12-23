@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'Nếu bạn cần thêm trợ giúp và thông ti
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Gói Composer');
 
+
+// ---- scaffolded for [vietnamese] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Trình soạn thảo');
+define('_OXYGEN_DARK_MODE', 'Chế độ tối');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Không có khuyến cáo bảo mật nào đã công bố áp dụng cho phiên bản đã cài đặt (đã kiểm tra bằng Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Không thể kiểm tra khuyến cáo bảo mật.');

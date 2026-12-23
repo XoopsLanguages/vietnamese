@@ -50,3 +50,8 @@ define('_BANNERS_LOGIN_OK', 'OK');
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Đã đăng xuất khỏi bảng quảng cáo');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Đăng xuất khỏi khu vực khách hàng quảng cáo?');
+define('_BANNERS_LOGGED_OUT', 'Bạn đã đăng xuất khỏi khu vực khách hàng quảng cáo.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Gửi thống kê của biểu ngữ %d đến địa chỉ email tài khoản của bạn?');

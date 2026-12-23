@@ -19,7 +19,7 @@ $content = '
 <h3>Yêu cầu</h3>
 <ul>
     <li>WWW Máy chủ (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS, v.v.)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 hoặc cao hơn, đề nghị 8.4+</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 hoặc cao hơn, đề nghị 8.5+</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 hoặc cao hơn, đề nghị 8.4.5+ </li>
 </ul>
 <h3>Trước bạn install</h3>

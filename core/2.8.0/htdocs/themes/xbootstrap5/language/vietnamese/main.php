@@ -68,3 +68,35 @@ define('THEME_ACCOUNT_TOOLBAR', 'Thanh công cụ');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', 'Tùy chọn xem bình luận');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Sửa khối');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Sửa khối này');
+define('THEME_TOOLBAR_SETTINGS', 'Cài đặt');
+define('THEME_TOOLBAR_CONTROL_PANEL', 'Bảng điều khiển');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Cấu hình hệ thống');
+define('THEME_TOOLBAR_PREFERENCES', 'Tùy chọn');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Mô-đun hệ thống');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Cài đặt chung');
+define('THEME_TOOLBAR_MENUS', 'Trình đơn');
+define('THEME_TOOLBAR_LANGUAGES', 'Ngôn ngữ');
+define('THEME_TOOLBAR_TOOLS', 'Công cụ');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Tùy chọn hệ thống');
+define('THEME_TOOLBAR_MODULES', 'Mô-đun');
+define('THEME_TOOLBAR_BLOCKS', 'Khối');
+define('THEME_TOOLBAR_TEMPLATES', 'Mẫu giao diện');
+define('THEME_TOOLBAR_MAINTENANCE', 'Bảo trì');
+define('THEME_TOOLBAR_DEBUGMODE', 'Chế độ gỡ lỗi');
+define('THEME_TOOLBAR_THIS_MODULE', 'Mô-đun này');
+define('THEME_TOOLBAR_USER_TOOLS', 'Người dùng');
+define('THEME_TOOLBAR_USERS', 'Danh sách người dùng');
+define('THEME_TOOLBAR_GROUPS', 'Nhóm');
+define('THEME_TOOLBAR_RANKS', 'Cấp bậc');
+define('THEME_TOOLBAR_FIND', 'Tìm');
+define('THEME_TOOLBAR_MAIL', 'Thư');
+define('THEME_TOOLBAR_COMMENTS', 'Bình luận');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Hình ảnh');
+define('THEME_TOOLBAR_IMAGES', 'Danh sách hình ảnh');
+define('THEME_TOOLBAR_AVATARS', 'Ảnh đại diện');
+define('THEME_TOOLBAR_SMILIES', 'Biểu tượng cảm xúc');
+define('THEME_TOOLBAR_BANNERS', 'Biểu ngữ');

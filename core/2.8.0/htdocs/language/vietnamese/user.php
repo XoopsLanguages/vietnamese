@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', 'Độ dài tối đa: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Bạn có chắc chắn muốn đăng xuất không?');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'Mật khẩu chứa một ký tự không được phép sử dụng.');
+define('_US_PWDTOOLONG', 'Mật khẩu vượt quá độ dài tối đa.');
+define('_US_FORGETDEVICES', 'Quên các thiết bị đã ghi nhớ');
+define('_US_FORGETDEVICES_CONFIRM', 'Ngừng tự động đăng nhập trên mọi thiết bị đang ghi nhớ tài khoản này? Lần sau, mỗi thiết bị sẽ yêu cầu mật khẩu của bạn. Các phiên đang mở trên thiết bị khác vẫn giữ nguyên cho đến khi kết thúc; hãy đổi mật khẩu để kết thúc chúng.');
+define('_US_FORGETDEVICES_DONE', 'Các thiết bị đã ghi nhớ của bạn đã bị quên. Lần sau, mỗi thiết bị sẽ yêu cầu mật khẩu của bạn.');
+define('_US_FORGETDEVICES_FAILED', 'Không thể quên các thiết bị đã ghi nhớ của bạn. Vui lòng thử lại sau.');
+define('_US_REMEMBER_NOT_CLEARED', 'Không thể xóa phiên đăng nhập đã ghi nhớ trên thiết bị này khỏi máy chủ. Chủ tài khoản có thể ngăn nó bằng “Quên các thiết bị đã ghi nhớ” trong cài đặt tài khoản của họ.');
+define('_US_LOGOUT_UNCONFIRMED', 'Thiết bị này đã đăng xuất, nhưng trang web không thể xác nhận rằng phiên đăng nhập đã ghi nhớ của nó đã bị hủy. Nếu bạn nghĩ cookie đã bị sao chép, hãy dùng “Quên các thiết bị đã ghi nhớ” hoặc đổi mật khẩu của bạn.');
+define('_US_REMEMBER_NOT_SAVED', 'Bạn đã đăng nhập, nhưng không thể ghi nhớ thiết bị này. Lần sau bạn sẽ được yêu cầu nhập mật khẩu.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Quản Trị Mạng');
+define('_US_GROUP_USERS', 'Thành Viên');
+define('_US_GROUP_ANONYMOUS', 'Khách');
+define('_US_LANGUAGE', 'Ngôn ngữ');
+define('_US_LANGUAGE_DESC', 'Chọn ngôn ngữ dùng cho tài khoản của bạn.');

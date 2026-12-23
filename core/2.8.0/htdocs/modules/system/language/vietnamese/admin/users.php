@@ -148,3 +148,6 @@ define('_AM_SYSTEM_USERS_USERSFOUND', 'Tìm thấy %s người dùng');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Không có người dùng như vậy');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'Địa chỉ email không hợp lệ');

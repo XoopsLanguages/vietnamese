@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Liên kết');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Mục');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Không có khuyến cáo bảo mật nào đã công bố áp dụng cho phiên bản đã cài đặt (đã kiểm tra bằng Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Không thể kiểm tra khuyến cáo bảo mật.');

@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Xác thực hai yếu tố');
 define('_MD_AM_TWOFACTORMODEDSC', 'Tắt tạm dừng mọi yêu cầu xác thực yếu tố thứ hai trong khi vẫn giữ nguyên việc đăng ký của mỗi thành viên. Tùy chọn cho phép thành viên đăng ký ứng dụng xác thực hoặc mã qua email, và yêu cầu xác thực đối với thành viên đã đăng ký.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Tắt (đã tạm dừng)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Tùy chọn');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Trình soạn thảo');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Các nút trên thanh công cụ SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Các nút hiển thị trên thanh công cụ SCEditor. Chúng giữ nguyên thứ tự và nhóm chuẩn; bỏ chọn một nút để ẩn nó. Nút mp3 chỉ xuất hiện khi phần mở rộng mp3 được bật trong config.php của textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Plugin SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Các plugin SCEditor tùy chọn sẽ được tải: autosave (khôi phục văn bản chưa gửi), autoyoutube (biến liên kết YouTube được dán thành video), plaintext (dán dưới dạng văn bản thuần), undo (lịch sử hoàn tác/làm lại).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Bật biểu tượng cảm xúc trong SCEditor?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Hiển thị nút biểu tượng cảm xúc và biến mã mặt cười thành hình ảnh khi gõ. Các mặt cười lấy từ Hệ thống > Mặt cười.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Cho phép thay đổi kích thước SCEditor?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Cho phép người dùng kéo cạnh dưới để thay đổi kích thước trình soạn thảo.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Mở rộng SCEditor theo nội dung?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Tự động làm trình soạn thảo cao hơn khi văn bản dài ra.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Bật kiểm tra chính tả trong SCEditor?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Dùng trình kiểm tra chính tả của trình duyệt khi gõ.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Chiều rộng SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Chiều rộng mặc định, ví dụ 100% hoặc 600px. Mô-đun tự đặt chiều rộng riêng sẽ giữ nguyên giá trị của nó.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Chiều cao SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Chiều cao mặc định, ví dụ 400px. Mô-đun tự đặt chiều cao riêng sẽ giữ nguyên giá trị của nó.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Danh mục nhận hình ảnh thả vào SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID của danh mục hình ảnh nhận các hình ảnh được thả hoặc dán vào trình soạn thảo (xem Hệ thống > Hình ảnh). Giá trị 0 sẽ tắt tính năng này. Chỉ người dùng đã đăng nhập và được phép tải lên danh mục đó mới có thể thả hình ảnh.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Mặc định của trang —');

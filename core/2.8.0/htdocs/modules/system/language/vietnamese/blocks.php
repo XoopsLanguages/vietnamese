@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Chặn 'Nội dung chờ' khôn
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Chiều cao khối (dòng)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Ngôn ngữ');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Kiểu hiển thị ngôn ngữ');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Lưới cờ');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Cờ và tên bản địa');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Chỉ tên bản địa');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Danh sách thả xuống');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Số cột (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Chiều rộng cờ tính bằng pixel (16–48)');

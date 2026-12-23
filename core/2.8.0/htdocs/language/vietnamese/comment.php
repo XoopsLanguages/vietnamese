@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Vô hiệu hóa bình luận');
 define('_CM_USER', 'Tên');
 define('_CM_EMAIL', 'E-mail');
 define('_CM_URL', 'Trang web');
+
+// ---- scaffolded for [vietnamese] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Không thể lưu bình luận.');
