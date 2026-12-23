@@ -82,4 +82,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Kích hoạt hệ thống quản lý men
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Bật quản lý Ngôn ngữ');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Quản lý sổ đăng ký ngôn ngữ, gói ngôn ngữ, kiểm tra tình trạng và ghi đè bản dịch của trang web.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Bắt đầu bằng ngôn ngữ của trình duyệt');
 define('_MI_SYSTEM_BNAME14', 'Bộ chuyển đổi ngôn ngữ');

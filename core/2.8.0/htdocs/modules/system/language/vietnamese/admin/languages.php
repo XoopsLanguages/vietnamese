@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Cờ (tùy chọn)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Cờ tự động (dựa trên ngôn ngữ)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Một lá cờ được gán tự động. Chọn một PNG cục bộ từ hình ảnh/cờ để ghi đè lên nó hoặc xóa tên tệp để khôi phục lựa chọn tự động.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Một lá cờ được gán tự động. Chọn lá cờ khác từ images/flags, hoặc chọn cờ tự động để quay lại.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Tải kết quả xuống');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Đã tải xuống và cài đặt');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP được gửi tới trình duyệt (chưa được cài đặt)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'Đã cập nhật tệp nguồn %d.
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Xem trước mã');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Lọc theo tên hoặc mã ngôn ngữ');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Đã chọn (bao gồm cả các hàng ẩn):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Hiển thị cho khách truy cập mới ngôn ngữ của trình duyệt, nếu ngôn ngữ đó được bật tại đây');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Nếu không, khách truy cập mới sẽ thấy ngôn ngữ mặc định. Khối ngôn ngữ và ngôn ngữ trong hồ sơ người dùng luôn được ưu tiên.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Xóa bộ đệm dịch');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Làm mới bản dịch sau khi chỉnh sửa thủ công. Đồng thời xóa tất cả bộ đệm đầu ra Smarty được hiển thị.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Đã xóa bộ nhớ đệm đầu ra của Smarty đã dịch và hiển thị.');
